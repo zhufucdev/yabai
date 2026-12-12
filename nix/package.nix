@@ -12,7 +12,7 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "yabai";
-  version = "7.1.25";
+  version = "7.11.0";
 
   src = ../.;
 
